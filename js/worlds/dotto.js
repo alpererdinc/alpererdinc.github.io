@@ -38,7 +38,7 @@
     });
   });
 
-  /* ── balls: a few of them, bouncing off the edges of the window ── */
+  /* ── dots: a few of them, bouncing off the edges of the window ── */
   const sky = document.querySelector(".cosmos");
   if (!sky || reduce) return;
 
